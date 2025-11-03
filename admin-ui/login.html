@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Fluent UI Web Components -->
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@fluentui/web-components/dist/web-components.min.js"></script>
+  <title>Admin Login</title>
+</head>
+<body>
+  <main class="center">
+    <div class="card">
+      <h1>APS Admin — Login</h1>
+      <form id="loginForm">
+        <label>Username
+          <input id="username" name="username" required />
+        </label>
+        <label>Password
+          <input id="password" name="password" type="password" required />
+        </label>
+        <div class="actions">
+          <fluent-button id="signInBtn" appearance="accent">Sign in</fluent-button>
+        </div>
+      </form>
+      <p class="muted">This is a mock login — no real authentication is performed.</p>
+    </div>
+  </main>
+  <script type="module" src="/admin-ui/dist/main.js"></script>
+</body>
+</html>

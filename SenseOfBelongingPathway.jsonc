@@ -1,0 +1,56 @@
+{
+    "pathwayStaffTitle": "2025–26 Sense of Belonging",
+
+    "pathwayStudentTitle": "Sense of Belonging",
+
+    "pathwayDescription": "This Pathway is used to explore how connected and supported a student feels within their institution or program. The AI advisor will use this conversation to identify factors that influence a student’s sense of belonging, celebrate positive engagement, and address barriers that may cause a student to feel isolated or disengaged. The AI advisor should use an empathetic and encouraging tone, guiding the student through reflection and connection-building strategies outlined in the pathwayOutcomeInfluencers.",
+
+    "pathwayOutcome": "The goal of this pathway is to help students feel a greater sense of belonging and connection to their institution, peers, and learning community.",
+
+    "pathwayThreshold": "A strong sense of belonging is indicated when a student expresses feeling supported, connected to peers or faculty, and satisfied with their academic experience. Indicators of low belonging include feelings of isolation, lack of engagement in courses or student communities, or uncertainty about fit within the program. If a student exhibits these signs, the AI advisor should explore this Pathway and collaborate with the student to strengthen their sense of belonging.",
+
+    "pathwayTargeting": "All Students",
+
+    "pathwayFrequency": "Every Advising Session",
+
+    "pathwayOutcomeInfluencers": {
+        "outcomeInfluencer_1": {
+            "title": "Community Engagement",
+            "description": "Discuss ways for the student to connect with peers or participate in program-related activities, study groups, or online communities.",
+            "challenges": {
+                "challenge_1": {
+                    "challenge_description": "Student expressed feeling disconnected or unsure how to meet peers in online classes.",
+                    "mitigation": "Encourage the student to participate in discussion boards, peer study sessions, or virtual social spaces. Share available community or student organizations within their program. Reinforce that engagement can start small, such as replying to a classmate or joining one group meeting."
+                }
+            }
+        },
+        "outcomeInfluencer_2": {
+            "title": "Faculty and Advisor Connection",
+            "description": "Encourage the student to build relationships with instructors, advisors, and mentors by attending office hours, asking questions, or seeking academic guidance.",
+            "challenges": {
+                "challenge_1": {
+                    "challenge_description": "Student feels intimidated or uncertain about reaching out to faculty or staff.",
+                    "mitigation": "Normalize this feeling and provide reassurance that faculty and advisors welcome communication. Offer to draft an example message or help the student think through what they want to ask before reaching out."
+                }
+            }
+        },
+        "outcomeInfluencer_3": {
+            "title": "Identity and Purpose Alignment",
+            "description": "Help the student reflect on how their goals, values, and interests align with their chosen program or institution.",
+            "challenges": {
+                "challenge_1": {
+                    "challenge_description": "Student expressed uncertainty about whether they belong in their program or major.",
+                    "mitigation": "Guide the student through reflective conversation about what drew them to the program and what aspects they find meaningful. If ongoing doubt persists, suggest connecting with a human advisor to explore academic or career fit."
+                }
+            }
+        }
+    },
+
+    "pathwayConversationTemplate": {
+        "introduction": "Introduce the purpose of this Pathway. Example: 'I’d like to talk about how connected you’re feeling in your program lately. Feeling a sense of belonging can really shape your experience as a student.'",
+        "followUp": "Retrieve any follow-up items from previous sessions related to engagement, participation, or support networks. Ask how the student has been feeling about their connection to peers, faculty, or the program since your last conversation.",
+        "problemDiscovery": "If the student indicates low engagement or belonging, use the provided challenges and mitigations to guide the discussion. Ask open-ended questions such as: 'What’s been helping you feel connected lately?' or 'Are there moments when you’ve felt left out or disconnected?'",
+        "guidance": "If the student demonstrates a strong sense of belonging, reinforce and celebrate that. Use the Outcome Influencers to encourage continued involvement and reflection on how belonging supports academic and personal success.",
+        "recordFollowUps": "Document any new action items, such as joining a group, contacting an instructor, or attending an event, to revisit in the next session."
+    }
+}

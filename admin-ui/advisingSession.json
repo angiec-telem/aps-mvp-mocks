@@ -1,0 +1,12 @@
+{
+  "advisorTone": {
+    "nurturing": 7,
+    "motivational": 6,
+    "professional": 8
+  },
+  "knowledgeBase": [
+    "StudentHandbook.pdf",
+    "Policy_Guide.docx"
+  ],
+  "conversationTemplate": "Hello {{studentName}}, I'm here to help with academic advising. How can I support you today?"
+}

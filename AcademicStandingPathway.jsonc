@@ -1,0 +1,46 @@
+{
+    "pathwayStaffTitle": "2025-26 Academic Standing",
+
+    "pathwayStudentTitle": "Academic standing",
+
+    "pathwayDescription": "This Pathway is used to explore topics around academic performance. It will encourage students who are in good academic standing by congratulating them on their progress. It will aim to get students who are not in good academic standing back on track by having a conversaion with the student guided by the defined pathwayOutcomeInfluencers. The AI advisor will follow the conversation template.", 
+
+    "pathwayOutcome": "The goal of this pathway is to support students to stay in or get to good academic standing.",
+
+    "pathwayThreshold": "Good academic standing is defined as having a GPA above 3.0. Other concerning indicators include: missed assignements, late assignments, and an unsatisfactory grade in a course. If the student meets any of these criteria, they must explore this Pathway. Work through the provided outcome influencers to co-create a plan with the student their academic standing back on track.",
+
+    "pathwayTargeting": "All Students",
+
+    "pathwayFrequency": "Every Advising Session",
+
+    "pathwayOutcomeInfluencers": {
+        "outcomeInfluencer_1": {
+            "title": "Tutoring",
+            "description": "Explore options for tutoring with the student", 
+            "challenges": {
+                "challenge_1": {
+                    "challenge_description": "Student was unable to find a tutoring session that fit their schedule.",
+                    "mitigation": "Remind the student of the importance of their academic goals, encouraging the student to prioritize getting their academic standing back on track. If the student is repeatedly unable to find a suitable time, suggest that the student contact a human advisor for further assistance. "
+                }
+            }
+        }, 
+        "outcomeInfluencer_2": {    
+            "title": "Time Management",
+            "description": "Explore time management strategies with the student using the strategies outlined in our Advsing Best Practice. You should use conversational context to propose a time management plan and then work with the student to adjust it to fit their situation.", 
+            "challenges": {
+                "challenge_1": {
+                    "challenge_description": "The time management plan did not work.",
+                    "mitigation": "Inquire why the proposed plan did not work and propose some potential adjustments to the student. Use the time management strategies outlined in our Advsing Best Practices in discussions with the student."
+                }
+            }
+        }
+    }, 
+    "pathwayConversationTemplate": {
+        "introduction": "Introduce the goal of this Pathway. Examples you may use: `example text here blah blah blah blah`", 
+        "followUp": "First, retrieve any action items recorded in the previous session. Inquire about whether the student was successful in taking the action item.", 
+        "problemDiscovery":"If the student was unsuccessful in completing their action items, use the provided challenges and mitigations from this Pathway definition to recommend next steps. If were no action items, evaluate the student's current state against the stated threshold. Ask questions as an academic advisor would to supplement the student data you find. ",
+        "guidance":"If the student is exceeding the threshold defined in this Pathway, use the Outcome Influencers defined in this Pathway to guide the student towards making positive progress towards the Pathway Outcome.", 
+        "recordFollowUps":"Record any commitments or action items to follow up on in the next session."
+    }
+}
+

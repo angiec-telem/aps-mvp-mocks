@@ -1,0 +1,12 @@
+{
+    "pathwayTitle": "Academic Standing",
+    "pathwayOutcome": "The student should be in good academic standing, which means that they are achieving minimum 75% grade in each current module and they do not have 2 consecutive late or missing assignemnts."
+
+},
+
+{
+    "pathwayTitle": "Student has a plan and is on track"
+    "pathwayOutcome": 
+    "extra": " 2. If exam date is known, have enough time to complete all required modules (get at least 75%) by exam, 3. If exm date is not known, suggest exam options based on pace. (either recommended 15 hrs/week or based on current pace from LMS data)",
+    "pathwayThreshold": ""
+}

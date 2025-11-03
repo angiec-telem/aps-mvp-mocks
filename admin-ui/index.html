@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Fluent UI Web Components (no build required) -->
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@fluentui/web-components/dist/web-components.min.js"></script>
+  <title>Advising Pathway Studio</title>
+</head>
+<body>
+  <header>
+    <h1>Advising Pathway Studio</h1>
+    <div style="display:flex;gap:12px;align-items:center">
+      <div id="userPanel" class="muted"></div>
+      <button id="logoutBtn" class="secondary">Logout</button>
+    </div>
+  </header>
+  <main>
+    <aside class="sidebar">
+      <div style="display:flex;gap:8px;margin-bottom:12px;align-items:center">
+  <fluent-button id="modeAdvising">Advising Session</fluent-button>
+        <fluent-button id="modePathway">Pathways</fluent-button>
+      </div>
+
+      <div id="advisingControls" style="display:none">
+        <p class="small">Global Advising Session settings: These will apply to all Advising Sessions.</p>
+      </div>
+
+      <div id="pathwayControls" style="display:none">
+        <label for="fileSelect">Select pathway file</label>
+        <select id="fileSelect"></select>
+        <div class="actions">
+          <fluent-button id="loadBtn">Load</fluent-button>
+        </div>
+      </div>
+    </aside>
+
+    <section class="configPane">
+      <div id="editor"></div>
+      <div style="margin-top:16px;display:flex;justify-content:flex-end">
+        <fluent-button id="saveChangesBtn" appearance="accent">Save Changes</fluent-button>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="/admin-ui/dist/main.js"></script>
+</body>
+</html>
